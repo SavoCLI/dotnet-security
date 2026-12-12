@@ -1,0 +1,30 @@
+{
+  "name": "dotnet-security",
+  "version": "0.1.0",
+  "description": "Proper security engineering for .NET systems: STRIDE threat modeling, injection and deserialization defenses, path traversal and upload safety, password hashing, sessions and refresh tokens, object-level authorization, applied cryptography, secrets management, XSS/CSRF/CORS/SSRF, privacy and PII, supply-chain auditing, security logging and rate limiting. Loaded at design/planning and again at review.",
+  "tags": [
+    "dotnet",
+    "csharp",
+    "security",
+    "dotnet-security",
+    "threat-modeling",
+    "stride",
+    "injection",
+    "xss",
+    "csrf",
+    "ssrf",
+    "authentication",
+    "authorization",
+    "passwords",
+    "cryptography",
+    "secrets",
+    "certificates",
+    "privacy",
+    "pii",
+    "supply-chain",
+    "vulnerabilities",
+    "audit-logging",
+    "rate-limiting"
+  ],
+  "entrypoint": "SKILL.md"
+}
