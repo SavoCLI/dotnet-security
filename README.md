@@ -44,12 +44,13 @@ checks to run before merging.
 | --- | --- |
 | `threat-modeling/` | STRIDE pass, trust boundaries, abuse cases, assets first |
 | `input/` | Injection defenses, deserialization safety, path traversal and file access |
-| `authentication/` | Password hashing (PBKDF2/Argon2), sessions/cookies/JWT/refresh rotation |
+| `authentication/` | Password hashing (PBKDF2/Argon2), sessions/cookies/JWT/refresh rotation, OAuth/OIDC flows with PKCE, passkeys (WebAuthn) |
 | `authorization/` | Object-level authorization (IDOR/BOLA), tenant isolation |
 | `cryptography/` | Applied crypto (AEAD, RNG, Data Protection), keys and secrets management |
 | `web/` | XSS/CSP output encoding, CSRF/CORS/clickjacking, SSRF-proof outbound fetching |
 | `data/` | File upload safety, privacy/PII minimization, retention and erasure |
-| `supply-chain/` | NuGet audit, lock files, typosquatting, SBOM discipline |
+| `supply-chain/` | NuGet audit, lock files, typosquatting, SBOM discipline, CI secret scanning |
+| `ai/` | Prompt injection, tool abuse, LLM data exfiltration defenses |
 | `operations/` | Security logging and audit trails, rate limiting and abuse resistance |
 | `configuration/` | Secure defaults: HSTS/headers, dev-surface gating, environment hardening |
 

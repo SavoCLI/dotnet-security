@@ -55,3 +55,7 @@ finished systems. Run it at both.
 | rate limiting, brute force, credential stuffing, lockout abuse | `operations/rate-limiting-and-abuse.md` |
 | PII, privacy, GDPR, data retention, erasure, field encryption | `data/privacy-and-pii-protection.md` |
 | HSTS, security headers, swagger exposure, secure defaults, environments | `configuration/secure-defaults.md` |
+| OAuth, OIDC, authorization code, PKCE, client credentials, device code, token validation | `authentication/oauth-oidc-flows.md` |
+| passkeys, WebAuthn, FIDO2, passwordless login, attestation | `authentication/passkeys-webauthn.md` |
+| secret scanning, gitleaks, trufflehog, push protection, leaked keys in CI | `supply-chain/ci-secret-scanning.md` |
+| prompt injection, LLM security, tool abuse, agent safety, indirect injection | `ai/prompt-injection-and-tool-safety.md` |
